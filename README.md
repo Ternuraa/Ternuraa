@@ -1,16 +1,14 @@
-## Hi there 👋
+## Елизавета Савельева
+Frontend Developer · React · TypeScript
 
-<!--
-**Ternuraa/Ternuraa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Делаю рабочие интерфейсы: формы, состояние, API, UI-kit.
 
-Here are some ideas to get you started:
+### Проекты
+- **[BookRoom](https://github.com/Ternuraa/frontend-trainee-bookroom)** — бронирование переговорных: React, TypeScript, WebSocket, тесты
+- **[Harbor](https://github.com/Ternuraa/Harbor)** — MVP аренды жилья: поиск, booking, auth, UI-kit  
+  Демо: http://93.77.164.66/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Стек
+React · TypeScript · React Router · Vite · SCSS/CSS · REST · WebSocket · Redux · Git 
+
+Telegram: [@LisaSavelieva](https://t.me/LisaSavelieva)
