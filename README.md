@@ -8,7 +8,6 @@
 <p align="center">
   <a href="https://www.lisavel.ru/">Сайт</a> ·
   <a href="mailto:savelievalisa@gmail.com">Email</a> ·
-  <a href="https://github.com/Ternuraa">GitHub</a>
 </p>
 
 ---
