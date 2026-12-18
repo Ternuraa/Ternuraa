@@ -36,23 +36,25 @@
 
 ### Selected work
 
-**[BookRoom](https://github.com/Ternuraa/frontend-trainee-bookroom)** — бронирование переговорных по макету Figma: список, расписание, бронь. REST + WebSocket, конфликт 409, тесты.  
-`React · TypeScript · React Router · Vite`
+#### [Играем вместе / play-together](https://github.com/Ternuraa/play-together)
+На хакатоне Яндекса (трек «Социальные механики») нужно было быстро собрать прототип совместной игры для двоих. Сделала лобби-флоу и игровой UI: приглашение друга, выбор игры, готовность, общий старт и обратную связь после раунда; связала экраны с realtime-событиями. Прототип дошёл до демо жюри — **2-е место**.
 
-**[Harbor](https://github.com/Ternuraa/Harbor)** — MVP бронирования жилья: поиск, карточки, профиль, избранное. UI-kit, адаптив, auth, деплой.  
-`React · TypeScript`
+`JavaScript · HTML/CSS · realtime UI · product flow`
 
-**[Напарник](https://github.com/Ternuraa/naparnik)** — AI-онбординг стажёров (кейс Авито, Hack&Change 2026): ответы по базе знаний, заявки, план адаптации.  
+#### [BookRoom](https://github.com/Ternuraa/frontend-trainee-bookroom)
+Тестовое на frontend: собрать сервис бронирования переговорных по макету Figma. Реализовала список комнат, карточку, расписание и управление бронями. Подключила REST и WebSocket, обработала конфликт 409, частичную отмену брони и написала юнит-тесты. В итоге — законченное приложение с live-синхронизацией и проверкой критичных сценариев.
+
+`React · TypeScript · React Router · Vite · REST · WebSocket`
+
+#### [Harbor](https://github.com/Ternuraa/Harbor)
+Нужен был MVP сервиса краткосрочного бронирования жилья. Закрыла ключевые сценарии: поиск, карточки объектов, бронь, профиль и избранное. Собрала интерфейс на React + TypeScript, оформила UI-kit и адаптив, настроила API, авторизацию и деплой. Получился рабочий MVP от поиска до брони и личного кабинета.
+
+`React · TypeScript · UI-kit · adaptive layout · auth`
+
+#### [Напарник](https://github.com/Ternuraa/naparnik)
+Кейс Авито на Hack&Change 2026: стажёрам сложно быстро адаптироваться — знания размазаны, доступы и заявки тормозят онбординг. Собрала продуктовые экраны AI-помощника и сценарии работы с ответами по базе знаний; в команде связали UI с бэкендом на Go, PostgreSQL и Redis. Результат — рабочий прототип онбординг-ассистента с понятным пользовательским флоу.
+
 `React · TypeScript · Go · PostgreSQL · Redis`
-
-<p align="center">
-  <a href="https://github.com/Ternuraa/frontend-trainee-bookroom">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ternuraa&repo=frontend-trainee-bookroom&theme=transparent&hide_border=true" alt="BookRoom" />
-  </a>
-  <a href="https://github.com/Ternuraa/Harbor">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ternuraa&repo=Harbor&theme=transparent&hide_border=true" alt="Harbor" />
-  </a>
-</p>
 
 ---
 
